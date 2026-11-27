@@ -9,6 +9,7 @@ Pas d’implémentation RGPD / captcha / cookies dans ce fichier : uniquement le
 
 Références croisées :
 
+- **Guide cutover détaillé (Vercel + Cloudflare, sans transfert)** : [`DEPLOY_VERCEL_CLOUDFLARE.md`](./DEPLOY_VERCEL_CLOUDFLARE.md)
 - Contact / Resend : [`docs/design/CONTACT_BACKEND.md`](../design/CONTACT_BACKEND.md)
 - Preview Vercel : [`docs/ops/VERCEL_PREVIEW.md`](./VERCEL_PREVIEW.md)
 - Search Console : [`docs/ops/GOOGLE_SEARCH_CONSOLE.md`](./GOOGLE_SEARCH_CONSOLE.md)
@@ -115,12 +116,16 @@ Détail pas à pas : [`GOOGLE_SEARCH_CONSOLE.md`](./GOOGLE_SEARCH_CONSOLE.md).
 ```text
 1. Clés Resend prod + env Production + VITE_SITE_ORIGIN
 2. Merge dev → main · Production Branch = main · Preview = dev
-3. DNS / SSL · deploy · smoke contact + robots/sitemap
-4. GSC vérif + sitemap + inspection URLs
-5. (Recommandé bientôt) Page confidentialité Q29 + liens
-6. (Si Analytics) Bandeau cookies en même temps que tracking
-7. (Si spam) Captcha · (si scale) Upstash
-8. (P2) OG 1200×630 · CDN R2 · mobile Figma
+3. DNS Cloudflare (A/@ + CNAME/www) → Vercel · SSL · redeploy
+4. Smoke contact + robots/sitemap sur https://www.mskcreation.net
+5. GSC vérif + sitemap + inspection URLs
+6. (Recommandé bientôt) Page confidentialité Q29 + liens
+7. (Si Analytics) Bandeau cookies en même temps que tracking
+8. (Si spam) Captcha · (si scale) Upstash
+9. (P2) OG 1200×630 · CDN R2 · mobile Figma
 ```
+
+Pas à pas détaillé (écrans Cloudflare / Vercel, dépannage, rollback) :  
+[`DEPLOY_VERCEL_CLOUDFLARE.md`](./DEPLOY_VERCEL_CLOUDFLARE.md).
 
 Mettre à jour les colonnes **Statut** de ce fichier au fur et à mesure (commit atomique doc OK).

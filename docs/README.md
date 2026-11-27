@@ -16,6 +16,7 @@ Point d’entrée de toute la doc du dépôt. Le README racine présente le proj
 | Formulaire contact / Resend | [`CONTACT_BACKEND.md`](./design/CONTACT_BACKEND.md) |
 | SEO (meta, JSON-LD, sitemap) | [`SEO_STRUCTURED_DATA.md`](./design/SEO_STRUCTURED_DATA.md) |
 | Preview / prod Vercel | [`VERCEL_PREVIEW.md`](./ops/VERCEL_PREVIEW.md) · [`PROD_GO_LIVE_CHECKLIST.md`](./ops/PROD_GO_LIVE_CHECKLIST.md) |
+| **Déploiement Vercel + Cloudflare (pas à pas)** | [`DEPLOY_VERCEL_CLOUDFLARE.md`](./ops/DEPLOY_VERCEL_CLOUDFLARE.md) |
 | Mobile | [`MOBILE_BRIEF.md`](./design/MOBILE_BRIEF.md) (pas d’UI inventée) |
 | Questions ouvertes Figma | [`FIGMA_OPEN_QUESTIONS.md`](./validation/FIGMA_OPEN_QUESTIONS.md) |
 | Gouvernance Cursor / skills | [`CURSOR_GOVERNANCE.md`](./architecture/CURSOR_GOVERNANCE.md) |
